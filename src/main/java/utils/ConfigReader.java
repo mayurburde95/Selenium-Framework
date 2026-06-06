@@ -1,0 +1,25 @@
+package utils;
+
+import java.io.InputStream;
+import java.util.Properties;
+
+public class ConfigReader {
+
+    private static final Properties properties = new Properties();
+
+    static {
+        try {
+            InputStream input = ConfigReader.class.getClassLoader().getResourceAsStream("config/qa.properties");
+            if (input == null) {
+                throw new RuntimeException("qa.properties not found");
+            }
+            properties.load(input);
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    public static String getProperty(String key) {
+        return properties.getProperty(key);
+    }
+}

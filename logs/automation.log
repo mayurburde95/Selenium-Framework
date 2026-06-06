@@ -1,0 +1,715 @@
+2026-06-06 00:24:37 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:24:42 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:24:42 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:24:43 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:24:44 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:24:45 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:24:45 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:24:45 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:24:45 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:24:45 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:24:46 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:24:49 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 00:29:11 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:29:15 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:29:15 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:29:16 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:29:17 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:29:18 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:29:18 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:29:18 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:29:18 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:29:18 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:29:18 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:29:21 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 00:32:50 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:32:53 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:32:53 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:32:54 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:32:56 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:32:59 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 00:34:31 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:34:34 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:34:34 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:34:34 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:34:35 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:34:37 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:34:40 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 00:35:33 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:35:33 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:35:33 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:35:34 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:35:34 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:35:35 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:35:35 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:35:36 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:35:36 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:35:36 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:35:36 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:35:39 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 00:48:54 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:48:54 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:48:54 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:48:55 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:48:57 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:48:57 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:48:57 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:48:58 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:48:58 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:48:58 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:48:58 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:49:01 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 00:51:47 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:51:48 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:51:48 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:51:49 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:51:50 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:51:50 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:51:50 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 1212//*[@id="APjFqb"]
+2026-06-06 00:51:52 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 00:51:52 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 00:51:52 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1212//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9a3300f8a10721003c60b82ff32837df, findElement {using=xpath, value=1212//*[@id="APjFqb"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64808}, goog:processID: 6792, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64808/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a3300f8a10721003c60b82ff32837df
+2026-06-06 00:51:53 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:51:53 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:51:54 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_005153.png
+2026-06-06 00:51:54 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_005153.png
+2026-06-06 00:54:15 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:54:15 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:54:15 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:54:16 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:54:17 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:54:17 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:54:17 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:54:18 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:54:18 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:54:18 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:54:18 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 00:54:20 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:54:20 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 00:54:21 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 00:54:21 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 00:54:21 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a434634090b0b7d6cc8da1b37ca85ed3, findElement {using=xpath, value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55517}, goog:processID: 1796, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55517/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a434634090b0b7d6cc8da1b37ca85ed3
+2026-06-06 00:54:22 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:54:22 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:54:23 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_005422.png
+2026-06-06 00:54:23 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_005422.png
+2026-06-06 00:55:39 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:55:39 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:55:39 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 00:55:40 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 00:55:41 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 00:55:41 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 00:55:41 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 00:55:42 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 00:55:44 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 00:55:44 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 00:55:44 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 00:55:44 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 00:55:44 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [17d0924bc2fda1109c63c5a9cc838bda, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61311}, goog:processID: 7996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61311/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 17d0924bc2fda1109c63c5a9cc838bda
+2026-06-06 00:55:45 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 00:55:45 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 00:55:46 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_005545.png
+2026-06-06 00:55:46 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_005545.png
+2026-06-06 01:12:26 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:12:26 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:12:26 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 01:12:27 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 01:12:28 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 01:12:28 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 01:12:28 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 01:12:29 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 01:12:31 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 01:12:31 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 01:12:31 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 01:12:31 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 01:12:31 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [64eb004cd93208d32b16827a300d6f4c, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59073}, goog:processID: 20436, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59073/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 64eb004cd93208d32b16827a300d6f4c
+2026-06-06 01:12:31 [main] ERROR utils.LoggerUtil - Failed to capture screenshot : Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59073}, goog:processID: 20436, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59073/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-06-06 01:19:32 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:19:32 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:19:32 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 01:19:33 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 01:19:33 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 01:19:34 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 01:19:34 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 01:19:35 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 01:19:37 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 01:19:37 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 01:19:37 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 01:19:37 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 01:19:37 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [607b63e9cf81d5307b278180994fc9e5, findElement {using=xpath, value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49228}, goog:processID: 13972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49228/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 607b63e9cf81d5307b278180994fc9e5
+2026-06-06 01:19:37 [main] ERROR utils.LoggerUtil - Failed to capture screenshot : Session ID is null. Using WebDriver after calling quit()?
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49228}, goog:processID: 13972, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49228/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+2026-06-06 01:24:35 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:24:36 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:24:36 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 01:24:36 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 01:24:38 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 01:24:38 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 01:24:38 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 01:24:38 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 01:24:40 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 01:24:40 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 01:24:40 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 01:24:40 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 01:24:40 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5c305af96b8a65ddb093288a584feaca, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56591}, goog:processID: 1820, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56591/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5c305af96b8a65ddb093288a584feaca
+2026-06-06 01:24:41 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_012441.png
+2026-06-06 01:24:41 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_012441.png
+2026-06-06 01:30:34 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:30:34 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:30:34 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 01:30:35 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 01:30:35 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 01:30:36 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 01:30:36 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 01:30:36 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 01:30:38 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 01:30:38 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 01:30:39 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 01:30:39 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 01:30:39 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a68b2be0510aab2fea65068b4b78589, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55970}, goog:processID: 16480, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55970/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a68b2be0510aab2fea65068b4b78589
+2026-06-06 01:30:39 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_013039.png
+2026-06-06 01:30:39 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_013039.png
+2026-06-06 01:31:55 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:31:55 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:31:55 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 01:31:56 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 01:31:56 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 01:31:57 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 01:31:57 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 01:31:58 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 01:32:00 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 01:32:00 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 01:32:00 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 01:32:00 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 01:32:00 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b34bfeed261e94639090e308d771ec1f, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64360}, goog:processID: 5040, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64360/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b34bfeed261e94639090e308d771ec1f
+2026-06-06 01:32:00 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_013200.png
+2026-06-06 01:32:00 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_013200.png
+2026-06-06 01:48:17 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:48:19 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:48:19 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 01:48:20 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 01:48:21 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 01:48:21 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 01:48:21 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 01:48:21 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 01:48:23 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 01:48:23 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 01:48:23 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 01:48:23 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 01:48:23 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3fd4292dfaec46401fd2afda205bd79b, findElement {using=xpath, value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52535}, goog:processID: 8632, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52535/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3fd4292dfaec46401fd2afda205bd79b
+2026-06-06 01:48:23 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 01:48:24 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 01:48:24 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_014824.png
+2026-06-06 01:48:24 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_014824.png
+2026-06-06 02:04:23 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 02:04:27 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 02:04:27 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 02:04:27 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 02:04:28 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 02:04:28 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 02:04:28 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:04:29 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 02:04:31 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 02:04:31 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 02:04:31 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 02:04:31 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 02:04:31 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [abb6c9c165283b55439718694402368d, findElement {using=xpath, value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51841}, goog:processID: 4584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51841/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: abb6c9c165283b55439718694402368d
+2026-06-06 02:04:31 [main] ERROR utils.LoggerUtil - Failed to capture screenshot : Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because "driver" is null
+2026-06-06 02:13:04 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 02:13:07 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 02:13:07 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 02:13:07 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 02:13:08 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 02:13:08 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 02:13:08 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:13:08 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 02:13:10 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 02:13:10 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 02:13:10 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 02:13:10 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 02:13:10 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d2f3865ba5e3ee427d64e3f79a4d2cac, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57525}, goog:processID: 15612, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57525/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d2f3865ba5e3ee427d64e3f79a4d2cac
+2026-06-06 02:13:10 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_021310.png
+2026-06-06 02:13:10 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_021310.png
+2026-06-06 02:13:39 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 02:13:40 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 02:13:40 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 02:13:40 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 02:13:41 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 02:13:41 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 02:13:41 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:13:41 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 02:13:43 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 02:13:43 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 02:13:43 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 02:13:43 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 02:13:43 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed5fd1ff6beee23e1575a652404cca3b, findElement {value=1211/html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58808}, goog:processID: 7712, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58808/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed5fd1ff6beee23e1575a652404cca3b
+2026-06-06 02:13:43 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_021343.png
+2026-06-06 02:13:43 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_021343.png
+2026-06-06 02:14:02 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 02:14:03 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 02:14:03 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 02:14:04 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 02:14:04 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 02:14:04 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 02:14:04 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:14:05 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 02:14:07 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 02:14:07 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: /html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 02:14:27 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 02:14:27 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 02:14:27 [main] ERROR utils.LoggerUtil - Reason : Expected condition failed: waiting for visibility of element located by By.xpath: /html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62037}, goog:processID: 8456, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62037/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc06c8e8056ae41575eeb971afb837a9
+2026-06-06 02:14:27 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_021427.png
+2026-06-06 02:14:27 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_021427.png
+2026-06-06 02:15:30 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 02:15:32 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 02:15:32 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 02:15:32 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 02:15:33 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 02:15:33 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 02:15:33 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:15:33 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 02:15:33 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 02:15:33 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: /html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1]
+2026-06-06 02:15:53 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 02:15:53 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 02:15:53 [main] ERROR utils.LoggerUtil - Reason : Expected condition failed: waiting for visibility of element located by By.xpath: /html/body/div[2]/div[4]/form/div[1]/div/div[2]/div[4]/div[7]/center/input[1] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64685}, goog:processID: 11168, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64685/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1cc5637a1743bd9ab9f7c134cd47b32a
+2026-06-06 02:15:54 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_021553.png
+2026-06-06 02:15:54 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_021553.png
+2026-06-06 02:16:16 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 02:16:17 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 02:16:17 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 02:16:17 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 02:16:18 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 02:16:20 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 11:59:30 [main] INFO  utils.LoggerUtil - Initializing browser
+2026-06-06 11:59:33 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 11:59:33 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 11:59:34 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 11:59:35 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 11:59:37 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:00:56 [main] INFO  utils.LoggerUtil - Initializing browser *********
+2026-06-06 12:00:57 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 12:00:57 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:00:58 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:00:58 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:00:58 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:00:58 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:00:59 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:00:59 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:00:59 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:00:59 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:01:01 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:01:57 [main] INFO  utils.LoggerUtil - Initializing browser *********
+2026-06-06 12:01:57 [main] INFO  utils.LoggerUtil - PASS : Chrome launched successfully
+2026-06-06 12:01:57 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:01:57 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:01:58 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:02:00 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:03:57 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:03:58 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:03:58 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:03:58 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:03:59 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:04:01 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:07:01 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:07:01 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:07:01 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:07:02 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:07:02 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:07:02 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:07:02 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 122222//*[@id="APjFqb"]
+2026-06-06 12:07:02 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:07:02 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:07:02 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 122222//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ab3fad2b48194e33bdff32b4feb74ec7, findElement {value=122222//*[@id="APjFqb"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53682}, goog:processID: 20044, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53682/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ab3fad2b48194e33bdff32b4feb74ec7
+2026-06-06 12:07:03 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_120703.png
+2026-06-06 12:07:03 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_120703.png
+2026-06-06 12:12:37 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:12:37 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:12:37 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:12:38 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:12:38 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:12:38 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:12:38 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.id: this_element_will_never_exist
+2026-06-06 12:13:39 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:13:39 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:13:39 [main] ERROR utils.LoggerUtil - Reason : Expected condition failed: waiting for visibility of element located by By.id: this_element_will_never_exist (tried for 60 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54715}, goog:processID: 9008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54715/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a42c15fb1a772d1e6e3c7370d8a4c3b4
+2026-06-06 12:13:39 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_121339.png
+2026-06-06 12:13:39 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_121339.png
+2026-06-06 12:25:59 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:25:59 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:25:59 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:26:00 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:26:00 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:26:00 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:26:00 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 122222//*[@id="APjFqb"]
+2026-06-06 12:26:01 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:26:01 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:26:01 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 122222//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d506051c98d0ffa762ce9cb1cc741e7e, findElement {value=122222//*[@id="APjFqb"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60186}, goog:processID: 16112, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60186/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d506051c98d0ffa762ce9cb1cc741e7e
+2026-06-06 12:26:01 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_122601.png
+2026-06-06 12:26:01 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_122601.png
+2026-06-06 12:26:31 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:26:31 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:26:31 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:26:31 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:26:32 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:26:32 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:26:32 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 122222//*[@id="APjFqb"]
+2026-06-06 12:26:32 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:26:32 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:26:32 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 122222//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bd61ffcdf92bdea457835eb2f69919db, findElement {value=122222//*[@id="APjFqb"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59638}, goog:processID: 21108, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59638/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bd61ffcdf92bdea457835eb2f69919db
+2026-06-06 12:26:32 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_122632.png
+2026-06-06 12:26:32 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_122632.png
+2026-06-06 12:28:37 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:28:37 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:28:37 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:28:37 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:28:38 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:28:38 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:28:38 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:28:39 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:28:39 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:28:39 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:28:39 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:28:39 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:29:00 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:29:00 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:29:00 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:29:00 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:29:01 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:29:01 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:29:01 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 1245//*[@id="APjFqb"]
+2026-06-06 12:29:01 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:29:01 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:29:01 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 1245//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a6e3eee68bcc9f457dd53fd078ea830f, findElement {using=xpath, value=1245//*[@id="APjFqb"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62574}, goog:processID: 1644, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62574/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a6e3eee68bcc9f457dd53fd078ea830f
+2026-06-06 12:29:01 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_122901.png
+2026-06-06 12:29:01 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_122901.png
+2026-06-06 12:37:14 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:37:14 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:37:14 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:37:14 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:37:15 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:37:57 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:37:57 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:37:57 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:37:57 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:37:58 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:44:51 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:44:51 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:44:51 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:44:51 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:44:52 [main] INFO  utils.LoggerUtil - PASS : ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:46:25 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:46:25 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:46:25 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:46:25 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:46:26 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:46:26 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:46:26 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:46:26 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:46:26 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:46:26 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:46:27 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:46:27 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:47:38 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:47:38 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:47:38 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:47:39 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:47:40 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 12:48:47 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:48:47 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:48:47 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:48:47 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:48:48 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:48:48 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:48:48 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 15151//*[@id="APjFqb"]
+2026-06-06 12:48:48 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:48:48 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:48:48 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 15151//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f8e61cb83b422bd8b37fb08b077fc323, findElement {value=15151//*[@id="APjFqb"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53678}, goog:processID: 6292, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53678/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f8e61cb83b422bd8b37fb08b077fc323
+2026-06-06 12:48:48 [main] INFO  utils.LoggerUtil - Screenshot captured: screenshots/verifyGooglePageLoads()_20260606_124848.png
+2026-06-06 12:48:48 [main] INFO  utils.LoggerUtil - Screenshot captured at : screenshots/verifyGooglePageLoads()_20260606_124848.png
+2026-06-06 12:55:10 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:55:10 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:55:10 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:55:10 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:55:11 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:55:11 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:55:11 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: 15151//*[@id="APjFqb"]
+2026-06-06 12:55:11 [main] ERROR utils.LoggerUtil - ===== TEST FAILED =====
+2026-06-06 12:55:11 [main] ERROR utils.LoggerUtil - Test Name : verifyGooglePageLoads()
+2026-06-06 12:55:11 [main] ERROR utils.LoggerUtil - Reason : invalid selector: Unable to locate an element with the xpath expression 15151//*[@id="APjFqb"] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': Type conversion failed while evaluating the expression.
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6225d17a495b08eabbd8cee6f79ca4f7, findElement {value=15151//*[@id="APjFqb"], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\acer\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65159}, goog:processID: 16580, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65159/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6225d17a495b08eabbd8cee6f79ca4f7
+2026-06-06 12:55:11 [main] INFO  utils.LoggerUtil - Screenshot captured: D:\full-selenium-junit-framework/screenshots/verifyGooglePageLoads()_20260606_125511.png
+2026-06-06 12:55:11 [main] INFO  utils.LoggerUtil - Screenshot captured at : D:/full-selenium-junit-framework/screenshots/verifyGooglePageLoads()_20260606_125511.png
+2026-06-06 12:56:36 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 12:56:37 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 12:56:37 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 12:56:37 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 12:56:38 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
+2026-06-06 14:28:52 [main] INFO  utils.LoggerUtil - ********* Initializing browser *********
+2026-06-06 14:28:52 [main] INFO  utils.LoggerUtil - PASS : ********* Chrome launched successfully *********
+2026-06-06 14:28:52 [main] INFO  utils.LoggerUtil - ===== TEST STARTED : verifyGooglePageLoads() =====
+2026-06-06 14:28:52 [main] INFO  utils.LoggerUtil - Starting Google Search Test
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - PASS : Google launched
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - Entering search text : Pavan Kakde
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - Entering keys in Text Box : By.xpath: //*[@id="APjFqb"]
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - PASS : Send keys successfully
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - Pressing ENTER
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - Pressing Enter Key: By.xpath: //*[@id="APjFqb"]
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - PASS : Pressed Enter key successfully
+2026-06-06 14:28:53 [main] INFO  utils.LoggerUtil - ===== TEST FINISHED : verifyGooglePageLoads() =====
