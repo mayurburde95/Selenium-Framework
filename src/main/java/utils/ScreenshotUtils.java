@@ -10,19 +10,21 @@ import java.util.Date;
 
 public class ScreenshotUtils {
 
-    public static String captureScreenshot(WebDriver driver, String fileName) {
-        try {
-            String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());
-            String screenshotDir = System.getProperty("user.dir") + "/screenshots/";
-            new File(screenshotDir).mkdirs();
-            String path = screenshotDir + fileName + "_" + timestamp + ".png";
-            File source = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
-            FileUtils.copyFile(source, new File(path));
-            LoggerUtil.info("Screenshot captured: " + path);
-            return path.replace("\\", "/");
-        } catch (IOException e) {
-            LoggerUtil.error("Failed to capture screenshot: " + e.getMessage());
-            return null;
-        }
+      public static String captureScreenshot(WebDriver driver, String actionName) {
+
+          String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss_SSS").format(new Date());
+          String testName = reports.ExtentTestManager.getTestName();
+          int stepNo = reports.ExtentTestManager.getNextStep();
+          String screenshotName = testName + "_STEP_" + String.format("%03d", stepNo) + "_" + actionName + "_" + timestamp + ".png";
+          String screenshotDir = System.getProperty("user.dir") + File.separator + "screenshots";
+          new File(screenshotDir).mkdirs();
+          String destination = screenshotDir + File.separator + screenshotName;
+          File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+          try {
+              FileUtils.copyFile(src, new File(destination));
+          } catch (IOException e) {
+              throw new RuntimeException(e);
+          }
+      return new File(destination).getAbsolutePath();
     }
 }

@@ -1,6 +1,7 @@
 package listeners;
 import baseDriver.BaseTest;
 import baseDriverFactory.DriverFactory;
+import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.Status;
 import org.junit.jupiter.api.extension.*;
 
@@ -15,8 +16,10 @@ public class TestListener implements BeforeTestExecutionCallback, TestWatcher {
     public void beforeTestExecution(ExtensionContext context) {
 
         LoggerUtil.info("===== TEST STARTED : " + context.getDisplayName() + " =====");
-        String testName = context.getDisplayName();
-        ExtentTestManager.setTest(ExtentManager.getInstance().createTest(testName));
+        ExtentTest extentTest = ExtentManager.getInstance().createTest(context.getRequiredTestMethod().getName());
+        ExtentTestManager.setTest(extentTest);
+        ExtentTestManager.setTestName(context.getRequiredTestMethod().getName());
+        ExtentTestManager.resetStepCounter();
     }
 
     @Override
@@ -35,7 +38,7 @@ public class TestListener implements BeforeTestExecutionCallback, TestWatcher {
         LoggerUtil.error("Reason : " + cause.getMessage());
         ExtentTestManager.getTest().log(Status.FAIL, cause.getMessage());
         try {
-            String screenshotPath = ScreenshotUtils.captureScreenshot(BaseTest.getDriver(), context.getDisplayName());
+            String screenshotPath = ScreenshotUtils.captureScreenshot(BaseTest.getDriver(), "TEST_FAILED");
             LoggerUtil.info("Screenshot captured at : " + screenshotPath);
             ExtentTestManager.getTest().addScreenCaptureFromPath(screenshotPath);
         } catch (Exception e) {

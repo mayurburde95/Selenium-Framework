@@ -8,6 +8,7 @@ import utils.WaitTimes;
 
 import java.time.Duration;
 import java.util.List;
+import reports.ReportManager;
 
 public class BasePage {
 
@@ -31,6 +32,7 @@ public class BasePage {
         LoggerUtil.info("Clicking element : " + locator);
         WebElement element = find(locator, waitTime);
         element.click();
+        ReportManager.stepWithScreenshot(driver, "Click","Clicked : " + locator);
         LoggerUtil.pass("Element clicked successfully");
     }
 
@@ -39,6 +41,7 @@ public class BasePage {
         WebElement element = find(locator, waitTime);
         element.clear();
         element.sendKeys(text);
+        ReportManager.stepWithScreenshot(driver, "sendKeysToElement","Entered text : " + text);
         LoggerUtil.pass("Send keys successfully");
     }
 
@@ -46,6 +49,7 @@ public class BasePage {
         LoggerUtil.info("Pressing Enter Key: " + locator);
         WebElement element = find(locator, waitTime);
         element.sendKeys(Keys.ENTER);
+        ReportManager.stepWithScreenshot(driver, "pressEnter","Pressed Enter Keys : " + locator);
         LoggerUtil.pass("Pressed Enter key successfully");
     }
 
